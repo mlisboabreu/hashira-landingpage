@@ -2,7 +2,7 @@ import Logo from "./Logo";
 
 export default function Nav() {
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-black flex items-center justify-between px-8 py-4 md:px-10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-ink flex items-center justify-between px-8 py-4 md:px-10">
       <a href="#hero">
         <Logo size="small" />
       </a>

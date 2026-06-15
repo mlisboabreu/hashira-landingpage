@@ -57,7 +57,7 @@ export default function Plans() {
                 </ul>
                 <a
                   href="#cta-final"
-                  className="block text-center border-2 border-black text-black font-semibold text-[17px] py-4 rounded-md hover:opacity-85 transition-opacity"
+                  className="block text-center border-2 border-ink text-ink font-semibold text-[17px] py-4 rounded-md hover:opacity-85 transition-opacity"
                 >
                   Começar agora
                 </a>
@@ -66,8 +66,8 @@ export default function Plans() {
 
             {/* Profissional */}
             <Reveal delay={120}>
-              <div className="card-hover border-2 border-black rounded-xl p-12 flex flex-col gap-6 relative h-full">
-                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-black text-white text-[13px] font-semibold px-5 py-1.5 rounded-full whitespace-nowrap tracking-wide">
+              <div className="card-hover border-2 border-ink rounded-xl p-12 flex flex-col gap-6 relative h-full">
+                <div className="absolute -top-4 left-1/2 -translate-x-1/2 bg-ink text-white text-[13px] font-semibold px-5 py-1.5 rounded-full whitespace-nowrap tracking-wide">
                   Mais escolhido
                 </div>
                 <p className="text-[22px] font-bold text-[#111]">

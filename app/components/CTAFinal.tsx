@@ -2,7 +2,7 @@
 
 export default function CTAFinal() {
   return (
-    <section id="cta-final" className="bg-black px-6 py-28 text-center">
+    <section id="cta-final" className="bg-ink px-6 py-28 text-center">
       <h2 className="text-3xl md:text-4xl font-extrabold text-white mb-11 leading-snug max-w-xl mx-auto">
         Comece a organizar o seu negócio hoje
       </h2>

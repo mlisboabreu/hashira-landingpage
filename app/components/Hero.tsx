@@ -4,7 +4,7 @@ export default function Hero() {
   return (
     <section
       id="hero"
-      className="bg-black flex flex-col items-center text-center gap-14 px-6 pt-40 pb-24 md:pt-44 md:pb-28"
+      className="bg-ink flex flex-col items-center text-center gap-14 px-6 pt-40 pb-24 md:pt-44 md:pb-28"
     >
       <Logo size="large" />
 

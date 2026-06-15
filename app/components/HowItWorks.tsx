@@ -24,7 +24,7 @@ export default function HowItWorks() {
               delay={i * 100}
               className="flex flex-col items-center text-center gap-5"
             >
-              <div className="w-[76px] h-[76px] rounded-full bg-black text-white text-[28px] font-bold flex items-center justify-center shrink-0">
+              <div className="w-[76px] h-[76px] rounded-full bg-ink text-white text-[28px] font-bold flex items-center justify-center shrink-0">
                 {step.n}
               </div>
               <p className="text-lg font-medium text-[#111] leading-snug">
